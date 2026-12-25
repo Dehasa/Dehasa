@@ -2,6 +2,9 @@
 
 **Civil & Infrastructure CAD/BIM Automation | Altyapı ve İnşaat Mühendisliği Otomasyonu**
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-çiçek-187a12252)
+[![WhatsApp Channel](https://img.shields.io/badge/WhatsApp_Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VbDgRLAIiRoxQZh7fX1v)
+
 Autodesk **Civil 3D** odaklı masaüstü uygulamaları, eklentiler ve parametrik mühendislik otomasyon araçları geliştiriyorum.  
 I develop desktop applications, plugins, and parametric engineering automation tools focused on **Autodesk Civil 3D**.
 
@@ -27,8 +30,8 @@ I develop desktop applications, plugins, and parametric engineering automation t
 
 ## Sürümler ve Destek / Releases & Support
 
-- **TR:** Sürüm duyuruları ve kurulum dosyaları ilgili `*-updates` depolarından takip edilebilir. Lisans ve teknik destek talepleri doğrudan iletişim kanallarından iletilebilir.
-- **EN:** Release notes and installers can be tracked via the respective `*-updates` repositories. Licensing and technical support requests can be submitted through direct contact channels.
+- **TR:** Sürüm duyuruları ve kurulum dosyaları ilgili `*-updates` depolarından ve [WhatsApp Kanalı](https://whatsapp.com/channel/0029VbDgRLAIiRoxQZh7fX1v) üzerinden takip edilebilir. Lisans ve teknik destek talepleri [LinkedIn](https://www.linkedin.com/in/abdullah-çiçek-187a12252) üzerinden iletilebilir.
+- **EN:** Release notes and installers can be tracked via the respective `*-updates` repositories and our [WhatsApp Channel](https://whatsapp.com/channel/0029VbDgRLAIiRoxQZh7fX1v). Licensing and technical support requests can be submitted via [LinkedIn](https://www.linkedin.com/in/abdullah-çiçek-187a12252).
 
 ---
 
